@@ -111,8 +111,6 @@ assistant.
 Push your work to a public GitHub repository, then use the submit link in your invitation email to send us the
 repository link and the video link before the deadline.
 
-## Your notes
-
 ### Project overview
 
 This is a handbook-grounded HR policy assistant. It retrieves current policy evidence from the generated handbook and
