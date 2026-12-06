@@ -1,0 +1,21 @@
+# Local Python environments
+.venv/
+venv/
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Per-student generated files; regenerate locally with data/generate.py
+data/handbook.md
+data/sample_qa.json
